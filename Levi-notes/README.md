@@ -36,28 +36,6 @@ Keys, distances, limits and every word on the screen are in `config.lua`.
 
 OneSync is recommended. Without it the server cannot check how far a player is from a note, and `/noteclear` only works from the console.
 
-## The style
-
-The look is the same as in our other scripts:
-
-- **Slanted blocks** right on top of the game, never a big window. Every block leans 7.6 degrees (`skewX(-7.6deg)`), its text stays straight, and the corners are sharp.
-- **One bright colour**, only for the main button. Everything else is dark, and turns light under the mouse.
-- **A real thing in the middle**: here a real sheet of paper, not a drawn box.
-- **Buttons say what happens**, with their key next to them: `E` Take it.
-- **Light**: the page does nothing while it is closed, the game side only looks for notes close to you, and nothing is loaded from the internet.
-
-| Part | Where to change it | Now |
-| --- | --- | --- |
-| Main button | `Config.Accent` in `config.lua` | `#FD6A18` |
-| Dark blocks | `.bar` in `html/style.css` | `rgba(14,16,20,.88)` |
-| Light blocks and keys | `.bar` in `html/style.css` | `#eceef0` |
-| Pens | `PENS` in `html/app.js` | blue, black, red |
-| Paper on the screen | `html/paper.webp` | 960 x 1245 |
-| Paper in the world | `html/world.png` | 256 x 332 |
-| Letters | `html/fonts`, buttons use `html/inter.woff2` | |
-
-All sizes are in `rem`: `1rem` is 10 pixels on a 1080p screen, and everything grows with the screen.
-
 ## The files
 
 Settings, game side, server side and page are kept apart, so you always know where to look:
@@ -67,7 +45,7 @@ Levi-notes
   config.lua        everything you may want to change, with comments
   client/main.lua   the game side: the paper in the world, sticking and reading
   server/main.lua   keeps the notes and checks everything a player sends
-  html/             the page: index.html, style.css, app.js, pictures and fonts
+  html/             the page, pictures and fonts
 ```
 
 ## Rights
