@@ -1,0 +1,32 @@
+/* Levi-notes © 2027 LEVI. All rights reserved. Free to use, not to sell or upload again. See LICENSE.txt | https://discord.gg/MmFq9zenuY */
+/* Everything stays under #notes. 1rem = 10px on a 1080p screen */
+@font-face{font-family:Inter;src:url(inter.woff2);font-weight:100 900}
+@font-face{font-family:Hand;src:url(fonts/nothing.woff2)}
+@font-face{font-family:Hand2;src:url(fonts/caveat-latin-ext.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C4}
+@font-face{font-family:Hand2;src:url(fonts/caveat-cyrillic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Hand3;src:url(fonts/ruqaa.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+html{font-size:calc(100vh/108)}
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+#notes{--a:#FD6A18;font:750 2rem/1.2 Inter;letter-spacing:-.015em;color:#fff;user-select:none}
+#notes *{box-sizing:border-box}#notes [hidden]{display:none!important}
+#notes #stage{position:absolute;right:53rem;top:0;width:0;height:100%}
+#notes #paper{position:absolute;left:-32rem;top:6.3rem;width:64rem;height:83rem;background:url(paper.webp) 0 0/100% 100%;transform:rotate(-2.2deg);filter:drop-shadow(0 .3rem .3rem rgba(0,0,0,.45)) drop-shadow(0 2.6rem 3rem rgba(0,0,0,.5));animation:note-in .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes note-in{from{opacity:0;transform:translateY(5rem) rotate(1deg)}}
+#notes #text,#notes #big{position:absolute;left:11.8rem;width:49.5rem;margin:0;padding:0;border:0;outline:0;background:none;resize:none;color:var(--pen);font-family:Hand,Hand2,Hand3,"Segoe Script",cursive;letter-spacing:0;caret-color:#15181d;mix-blend-mode:multiply;font-variant-ligatures:none}
+#notes #text{top:13.6rem;height:41.4rem;font-size:4.4rem;line-height:4.6rem;overflow:hidden;unicode-bidi:plaintext;transform:rotate(-.3deg);transform-origin:0 100%}
+#notes #big{top:56.3rem;height:9.2rem;font-size:7.2rem;line-height:9.2rem;transform:rotate(-2deg);transform-origin:0 100%}
+#notes ::placeholder{color:#15181d;opacity:.5}
+#notes #line{position:absolute;top:64.8rem;height:4.6rem;fill:none;stroke:var(--pen);stroke-width:.32rem;stroke-linecap:round;mix-blend-mode:multiply;overflow:visible}#notes #line path{vector-effect:non-scaling-stroke}
+#notes .read #text,#notes .read #big{pointer-events:none}
+#notes .half{animation:none!important;transition:transform .42s cubic-bezier(.4,0,.8,.6),opacity .42s}
+#notes .half.l{clip-path:polygon(0 0,54% 0,47% 12%,53% 24%,46% 37%,52% 50%,45% 63%,51% 76%,46% 88%,50% 100%,0 100%)}#notes .half.r{clip-path:polygon(54% 0,100% 0,100% 100%,50% 100%,46% 88%,51% 76%,45% 63%,52% 50%,46% 37%,53% 24%,47% 12%)}
+#notes .half.l.go{transform:translate(-16rem,14rem) rotate(-17deg);opacity:0}#notes .half.r.go{transform:translate(16rem,17rem) rotate(13deg);opacity:0}
+#notes .bar{position:absolute;display:flex;gap:.8rem;left:0;top:95.2rem;transform:translateX(-50%)}#notes .bar.low{left:50%}#notes .bar.say{left:50%;top:87.8rem}
+#notes .bar>*{height:5.8rem;padding:0 2.4rem;display:flex;align-items:center;gap:1.4rem;border:0;background:rgba(14,16,20,.88);color:#fff;font:inherit;letter-spacing:inherit;transform:skewX(-7.6deg);white-space:nowrap;outline:0}
+#notes .bar>*>*{transform:skewX(7.6deg)}
+#notes .bar button{cursor:pointer;transition:background-color .14s}#notes .bar button:hover{background:#eceef0;color:#15181d}
+#notes .bar b{font-weight:850;font-size:1.7rem;min-width:2.8rem;height:2.8rem;padding:0 .7rem;display:grid;place-items:center;background:#eceef0;color:#15181d}#notes .bar button:hover b{background:#15181d;color:#fff}
+#notes .bar .a{background:var(--a);color:#15181d}#notes .bar .a b{background:#15181d;color:#fff}#notes .bar button.a:hover{background:var(--a);filter:brightness(1.14)}
+#notes .bar button:disabled{background:rgba(14,16,20,.88);color:#8b9198;cursor:default}
+#notes .bar button:focus-visible{box-shadow:inset 0 0 0 .3rem #fff}
+#notes .pens{padding:0 1.6rem;gap:.8rem}#notes .bar .pens button{width:3.4rem;height:3.4rem;padding:0;border:.4rem solid #eceef0;transform:none;background:var(--c)}#notes .bar .pens button.on{border-color:var(--a);box-shadow:0 0 0 .2rem var(--a)}#notes .pens>*{transform:none}

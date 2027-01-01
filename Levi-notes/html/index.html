@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Levi-notes © 2027 LEVI. All rights reserved. Free to use, not to sell or upload again. See LICENSE.txt | https://discord.gg/MmFq9zenuY -->
+<html>
+<head>
+<meta charset="utf-8">
+<title>Levi-notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="notes">
+  <div id="stage" hidden>
+    <div id="paper">
+      <textarea id="text" dir="auto" maxlength="400" spellcheck="false"></textarea>
+      <input id="big" dir="auto" maxlength="30" spellcheck="false" autocomplete="off">
+      <svg id="line" viewBox="0 0 320 50" preserveAspectRatio="none"><path d="M2 36C100 14 210 24 316 2M20 48C120 28 200 34 290 18"/></svg>
+    </div>
+    <div class="bar" id="bar"></div>
+  </div>
+  <div class="bar low" id="hint" hidden></div>
+  <div class="bar say" id="say" hidden><div><span></span></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

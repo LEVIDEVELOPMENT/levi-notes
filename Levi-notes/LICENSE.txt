@@ -1,0 +1,18 @@
+Levi-notes
+Copyright © 2027 LEVI. All rights reserved.
+Discord: https://discord.gg/MmFq9zenuY
+
+This script is free. You may:
+- use it on your own server, also on a server that earns money
+- change it for your own server
+
+You may not:
+- sell it, alone or inside a pack
+- upload it again or share it somewhere else, changed or not. Share the link to LEVI's store instead
+- remove the name LEVI or say that you made it
+
+The script comes as it is, without any warranty. LEVI is not responsible for problems that come from using it.
+
+Not made by LEVI, these parts keep their own licences:
+- The surface of the paper: Paper003 by ambientCG, CC0
+- The fonts Nothing You Could Do, Caveat, Aref Ruqaa and Inter: SIL Open Font License 1.1, see html/fonts
